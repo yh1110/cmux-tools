@@ -1,0 +1,14 @@
+{
+  "name": "cmux-tools",
+  "private": true,
+  "version": "0.1.0",
+  "description": "TUI tools for the cmux Dock",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "git-graph": "bun run packages/git-graph/src/index.ts",
+    "file-tree": "bun run packages/file-tree/src/index.ts"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  }
+}

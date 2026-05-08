@@ -1,0 +1,28 @@
+{
+  "lockfileVersion": 1,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "cmux-tools",
+    },
+    "packages/file-tree": {
+      "name": "@cmux-tools/file-tree",
+      "version": "0.1.0",
+      "bin": {
+        "cmux-file-tree": "./bin/cmux-file-tree",
+      },
+    },
+    "packages/git-graph": {
+      "name": "@cmux-tools/git-graph",
+      "version": "0.1.0",
+      "bin": {
+        "cmux-git-graph": "./bin/cmux-git-graph",
+      },
+    },
+  },
+  "packages": {
+    "@cmux-tools/file-tree": ["@cmux-tools/file-tree@workspace:packages/file-tree"],
+
+    "@cmux-tools/git-graph": ["@cmux-tools/git-graph@workspace:packages/git-graph"],
+  }
+}

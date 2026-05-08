@@ -1,0 +1,12 @@
+{
+  "name": "@cmux-tools/file-tree",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "cmux-file-tree": "./bin/cmux-file-tree"
+  },
+  "scripts": {
+    "start": "bun run src/index.ts"
+  }
+}
