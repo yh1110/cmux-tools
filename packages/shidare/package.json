@@ -1,10 +1,10 @@
 {
-  "name": "@cmux-tools/file-tree",
+  "name": "@cmux-tools/shidare",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "bin": {
-    "cmux-file-tree": "./bin/cmux-file-tree"
+    "shidare": "./bin/shidare"
   },
   "scripts": {
     "start": "bun run src/index.ts"

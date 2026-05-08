@@ -2,11 +2,11 @@
   "name": "cmux-tools",
   "private": true,
   "version": "0.1.0",
-  "description": "TUI tools for the cmux Dock",
+  "description": "TUI tools for cmux tabs",
   "workspaces": ["packages/*"],
   "scripts": {
-    "git-graph": "bun run packages/git-graph/src/index.ts",
-    "file-tree": "bun run packages/file-tree/src/index.ts"
+    "shidare": "bun run packages/shidare/src/index.ts",
+    "seseragi": "bun run packages/seseragi/src/index.ts"
   },
   "engines": {
     "bun": ">=1.1.0"
