@@ -25,7 +25,7 @@ function findGitRoot(cwd: string): string | null {
 }
 
 function pickBackend(): Backend | null {
-  const explicit = process.env.CMUX_FILE_TREE_BACKEND;
+  const explicit = process.env.SHIDARE_BACKEND;
   if (explicit === "yazi" || explicit === "broot") {
     if (which(explicit)) return explicit;
   }

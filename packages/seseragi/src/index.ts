@@ -51,7 +51,7 @@ bind generic <Ctrl-r> refresh
 `;
 
 function writeTigrcPreset(): string {
-  const dir = mkdtempSync(join(tmpdir(), "cmux-git-graph-"));
+  const dir = mkdtempSync(join(tmpdir(), "seseragi-"));
   const path = join(dir, "tigrc");
   writeFileSync(path, TIGRC_PRESET, "utf8");
   return path;
@@ -64,7 +64,7 @@ function main(): void {
   const root = findGitRoot(cwd);
   if (!root) {
     process.stderr.write(
-      `Not a git repository: ${cwd}\nRun cmux-git-graph from inside a git working tree.\n`,
+      `Not a git repository: ${cwd}\nRun seseragi from inside a git working tree.\n`,
     );
     process.exit(1);
   }

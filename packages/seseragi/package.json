@@ -1,10 +1,10 @@
 {
-  "name": "@cmux-tools/git-graph",
+  "name": "@cmux-tools/seseragi",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "bin": {
-    "cmux-git-graph": "./bin/cmux-git-graph"
+    "seseragi": "./bin/seseragi"
   },
   "scripts": {
     "start": "bun run src/index.ts"
