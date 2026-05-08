@@ -55,18 +55,22 @@ bun run file-tree    # yazi が起動
 
 ### 4. グローバルコマンドとして使う
 
+各パッケージ dir で `bun link` を実行すると、`~/.bun/bin/` に bin が登録されて PATH からどこでも呼べるようになります。
+
 ```bash
 cd packages/git-graph && bun link
 cd ../file-tree       && bun link
-bun link @cmux-tools/git-graph @cmux-tools/file-tree
 ```
 
-これで PATH 上に以下のコマンドが入ります:
+確認:
 
 ```bash
-cmux-git-graph
-cmux-file-tree
+which cmux-git-graph cmux-file-tree
+# /Users/<you>/.bun/bin/cmux-git-graph
+# /Users/<you>/.bun/bin/cmux-file-tree
 ```
+
+> NOTE: `bun link <package-name>` は他プロジェクトの `node_modules` に依存として差し込みたい時だけ使うコマンドです。CLI として使うだけなら上記 2 行で十分です。
 
 ### 5. cmux Dock に登録
 
